@@ -61,12 +61,12 @@ performance on the test dataset:
 Jupyter Notebook
 ----------------
 
-The complete implementation, including data preparation,
-model training, visualisations and evaluation, is available
-in the Jupyter Notebook below.
+The complete implementation of the project is available
+as an interactive, notebook-style document.
 
-.. toctree::
-   :maxdepth: 1
+The notebook includes the data preparation, exploratory
+analysis, machine learning models, visualisations and
+evaluation results.
 
-   M3_Lynx_Project
+:doc:`Open the complete Jupyter Notebook <M3_Lynx_Project>`
 
