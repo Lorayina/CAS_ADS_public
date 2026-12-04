@@ -57,6 +57,7 @@ performance on the test dataset:
 * Balanced Accuracy: 91.0%
 * F1-Score: 90.8%
 
+
 Jupyter Notebook
 ----------------
 
@@ -67,4 +68,5 @@ in the Jupyter Notebook below.
 .. toctree::
    :maxdepth: 1
 
-   ../Module 3/M3_Lynx_Project
+   M3_Lynx_Project
+
