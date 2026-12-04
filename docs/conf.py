@@ -17,6 +17,7 @@ extensions = [
     "sphinx.ext.autodoc",
     "sphinx.ext.napoleon",
     "sphinx.ext.viewcode",
+    "nbsphinx",
 ]
 
 # General configuration
@@ -25,3 +26,7 @@ exclude_patterns = ["_build", "Thumbs.db", ".DS_Store"]
 
 # HTML output
 html_theme = "sphinx_rtd_theme"
+
+# Do not execute notebooks during documentation build.
+# Use the outputs already stored in the notebook.
+nbsphinx_execute = "never"
