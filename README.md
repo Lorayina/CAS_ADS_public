@@ -1,6 +1,6 @@
 > [!NOTE]
 > The report in Module 1 is a copy of the report submitted for the module 1 assignment, but without personal information like address and signature.
-> More detailed documentation can be found [![here](https://img.shields.io/badge/Laura's-Documentation-blue)](https://cas-ads-public.readthedocs.io/en/latest/index.html)
+> More detailed documentation can be found here [![here](https://img.shields.io/badge/Laura's-Documentation-blue)](https://cas-ads-public.readthedocs.io/en/latest/index.html)
 
 <details>
 <summary>
