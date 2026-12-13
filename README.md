@@ -51,6 +51,11 @@ CAS_ADS_public/
 │   ├── module_6.rst
 │   └── M3_Lynx_Project.nblink
 │
+├── .github/
+│   └── workflows/
+│       └── deploy.yml
+│
+│
 ├── .readthedocs.yaml
 ├── README.md
 └── requirements.txt
