@@ -9,48 +9,53 @@ at the University of Bern.
 > More detailed documentation can be found here [![here](https://img.shields.io/badge/Laura's-Documentation-blue)](https://cas-ads-public.readthedocs.io/en/latest/index.html)
 
 ```text
-\---CAS_ADS_public-main
-    |   .readthedocs.yaml
-    |   README.md
-    |   requirements.txt
-    |
-    +---docs
-    |       conf.py
-    |       final_project.rst
-    |       index.rst
-    |       M3_Lynx_Project.nblink
-    |       module_1.rst
-    |       module_2.rst
-    |       module_3.rst
-    |       module_4.rst
-    |       module_5.rst
-    |       module_6.rst
-    |
-    +---Final Project
-    |       README.md
-    |
-    +---Module 1
-    |       CAS-ADS-M1-Project_CDR-Laura-wo-address.pdf
-    |       Lynx_Observations-Laura.ipynb
-    |       README
-    |
-    +---Module 2
-    |       Lynx-Presentation_Laura.pdf
-    |       README.md
-    |
-    +---Module 3
-    |       M3_Lynx_Project.ipynb
-    |       Presentation_M3_Laura.pdf
-    |       README.md
-    |
-    +---Module 4
-    |       README.md
-    |
-    +---Module 5
-    |       README.md
-    |
-    \---Module 6
-            README.md
+## Repository Structure
+
+```text
+CAS_ADS_public/
+│
+├── Final Project/
+│   └── README.md
+│
+├── Module 1/
+│   ├── CAS-ADS-M1-Project_CDR-Laura-wo-address.pdf
+│   ├── Lynx_Observations-Laura.ipynb
+│   └── README.md
+│
+├── Module 2/
+│   ├── Lynx-Presentation_Laura.pdf
+│   └── README.md
+│
+├── Module 3/
+│   ├── M3_Lynx_Project.ipynb
+│   ├── Presentation_M3_Laura.pdf
+│   └── README.md
+│
+├── Module 4/
+│   └── README.md
+│
+├── Module 5/
+│   └── README.md
+│
+├── Module 6/
+│   └── README.md
+│
+├── docs/
+│   ├── conf.py
+│   ├── index.rst
+│   ├── final_project.rst
+│   ├── module_1.rst
+│   ├── module_2.rst
+│   ├── module_3.rst
+│   ├── module_4.rst
+│   ├── module_5.rst
+│   ├── module_6.rst
+│   └── M3_Lynx_Project.nblink
+│
+├── .readthedocs.yaml
+├── README.md
+└── requirements.txt
+```
 ```
 
 <details>
