@@ -8,6 +8,21 @@ at the University of Bern.
 > The report in Module 1 is a copy of the report submitted for the module 1 assignment, but without personal information like address and signature.
 > More detailed documentation can be found here [![here](https://img.shields.io/badge/Laura's-Documentation-blue)](https://cas-ads-public.readthedocs.io/en/latest/index.html)
 
+CAS_ADS_public/
+│
+├── Final Project/
+├── Module 1/
+├── Module 2/
+├── Module 3/
+├── Module 4/
+├── Module 5/
+├── Module 6/
+│
+├── docs/
+├── .readthedocs.yaml
+├── README.md
+└── requirements.txt
+
 <details>
 <summary>
   The folders contain the files used for the respective module's assignments.
