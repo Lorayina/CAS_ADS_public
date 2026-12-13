@@ -1,7 +1,7 @@
 
 Module 1 – Data Acquisition and Management
 ==========================================
-# Module 1 – Data Science Project Design 
+
 ## Overview
 
 This module focuses on the conceptual design and implementation of a data science project investigating the spatio-temporal distribution of Eurasian lynx (*Lynx lynx*) observations in Switzerland and neighbouring regions.
