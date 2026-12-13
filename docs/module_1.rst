@@ -2,7 +2,8 @@
 Module 1 – Data Acquisition and Management
 ==========================================
 
-## Overview
+Overview
+------------------------------------------
 
 This module focuses on the conceptual design and implementation of a data science project investigating the spatio-temporal distribution of Eurasian lynx (*Lynx lynx*) observations in Switzerland and neighbouring regions.
 
@@ -10,7 +11,8 @@ The project uses biodiversity observation data collected through the KORA monito
 
 The main objective is to investigate how environmental, geographic and seasonal variables relate to lynx observation patterns. The project also establishes the foundation for a predictive model estimating the probability of observing a lynx in a specific area and at a given time.
 
-## Project Objectives
+Project Objectives
+-----------------------------------------
 
 The analysis is guided by two main research questions:
 
@@ -19,7 +21,8 @@ The analysis is guided by two main research questions:
 
 The first question is addressed through exploratory data analysis and statistical methods. The second provides the direction for the subsequent development of a predictive model.
 
-## Methods and Implementation
+Methods and Implementation
+-------------------------------------------
 
 The project is implemented in Python using Jupyter Notebooks. The notebook includes the code for retrieving, preparing and analysing the data, including the option to obtain observation records through the GBIF API.
 
@@ -34,7 +37,8 @@ The main steps include:
 
 The analysis uses Python libraries including Pandas, NumPy, Matplotlib, Seaborn, SciPy and Statsmodels.
 
-## Preliminary Findings
+Preliminary Findings
+---------------------------------
 
 The exploratory and statistical analyses indicate seasonal differences in the elevation distribution of lynx observations. A comparison of historical and more recent observations also suggests a shift towards lower elevations.
 
