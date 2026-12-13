@@ -6,7 +6,7 @@ at the University of Bern.
 
 > [!NOTE]
 > The report in Module 1 is a copy of the report submitted for the module 1 assignment, but without personal information like address and signature.
-> More detailed documentation can be found here via read the docs [![here](https://img.shields.io/badge/ReadtheDocs-Documentation-blue)](https://cas-ads-public.readthedocs.io/en/latest/index.html) or here on github pages [![here](https://img.shields.io/badge/GitHubPages-Documentation-blue)]([https://cas-ads-public.readthedocs.io/en/latest/index.html](https://lorayina.github.io/CAS_ADS_public/)
+> More detailed documentation can be found here via read the docs [![here](https://img.shields.io/badge/ReadtheDocs-Documentation-blue)](https://cas-ads-public.readthedocs.io/en/latest/index.html) or here on github pages [![here](https://img.shields.io/badge/GitHubPages-Documentation-blue)](https://lorayina.github.io/CAS_ADS_public/)
 
 Repository Structure
 --------
